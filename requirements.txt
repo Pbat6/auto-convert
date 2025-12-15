@@ -1,0 +1,28 @@
+# Google AI SDK (Gemini API)
+google-genai>=0.8.0,<1.0.0
+
+# Environment variables
+python-dotenv>=1.0.0,<2.0.0
+
+# Web scraping & Cloudflare bypass
+cloudscraper>=1.2.71,<2.0.0
+beautifulsoup4>=4.12.0,<5.0.0
+requests>=2.31.0,<3.0.0
+
+# File locking
+filelock>=3.13.0,<4.0.0
+
+# Web framework
+flask>=3.0.0,<4.0.0
+flask-socketio>=5.3.0,<6.0.0
+
+# Timezone handling
+pytz>=2024.1
+
+# Browser automation
+selenium>=4.15.0,<5.0.0
+undetected-chromedriver>=3.5.4,<4.0.0
+
+# Utilities
+setuptools>=68.0.0  # support undetected-chromedriver library
+pyperclip>=1.8.2  # support copy
